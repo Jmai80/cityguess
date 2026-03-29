@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CityGuess</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>CITYGUESS</h1>
+    </header>
+
+    <main>
+      <!-- Startskärm -->
+      <div id="start-screen">
+        <p>Gissa staden bakom landmärket!</p>
+        <p>20 frågor · 25 sekunder per fråga · 1 poäng per rätt svar</p>
+        <button id="start-btn">Starta spelet</button>
+      </div>
+
+      <!-- Spelskärm -->
+      <div id="game-screen" class="hidden">
+        <div id="progress">Fråga <span id="question-number">1</span> av 20</div>
+        <div id="timer-container">
+          <div id="timer-bar"></div>
+        </div>
+        <div id="timer-text">25</div>
+        <img id="landmark-image" src="" alt="Landmärke" />
+        <div id="input-area">
+          <input type="text" id="city-input" placeholder="Skriv stadens namn..." autocomplete="off" />
+          <button id="guess-btn">Gissa</button>
+        </div>
+        <div id="feedback"></div>
+      </div>
+
+      <!-- Slutskärm -->
+      <div id="end-screen" class="hidden">
+        <h2>Omgången är slut!</h2>
+        <p id="final-score"></p>
+        <div id="highscore-form">
+          <p>Skriv in ditt namn för att spara ditt resultat!</p>
+          <input type="text" id="player-name" placeholder="Ditt namn" maxlength="20" />
+          <button id="save-btn">Spara</button>
+        </div>
+        <button id="restart-btn">Spela igen</button>
+      </div>
+
+      <!-- Highscore -->
+      <div id="highscore">
+        <h2>Topp 10</h2>
+        <ol id="highscore-list"></ol>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
